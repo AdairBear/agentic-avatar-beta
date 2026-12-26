@@ -1,0 +1,19 @@
+index.html
+  s_1c52e1097ddde7::t_ca7c7178b4636a 1-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b85354577059857ef98dba38624d5cd5c0d99a40",
+  "prompts": {},
+  "sessions": {
+    "s_1c52e1097ddde7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "940c8487-fd1c-42dc-9163-5e0d08c9570a",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Thomas Adair <34932535+AdairBear@users.noreply.github.com>"
+    }
+  }
+}
